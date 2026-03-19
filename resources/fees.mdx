@@ -57,6 +57,12 @@ For example, if you set `"fee": 10` (10 basis points), 5 bps go to your partner 
 The 50/50 split is the default arrangement. Revenue share terms are negotiable — reach out through the [Partner Dashboard](https://partners.near-intents.org/) to discuss custom terms.
 </Info>
 
+### Improvement Fee
+
+**50%** of any improvement when execution beats the quote. User gets quoted amount + 50% of the excess; we take the other 50%.
+
+**Applies when:** Swap completes within **30 minutes** of quote creation, and only for `EXACT_INPUT`, `EXACT_OUTPUT`, or `ANY_INPUT` (not `FLEX_INPUT`).
+
 <Card title="Fee Configuration Guide" icon="wallet" href="/integration/distribution-channels/1click-api/fee-config">
   Learn how to configure and collect fees from your integration
 </Card>
